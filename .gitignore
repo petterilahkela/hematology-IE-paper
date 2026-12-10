@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Data files (Patient data privacy!)
+*.xlsx
+*.csv
+*.pkl
+
+# Model files (Too large for Git)
+*.gguf
+*.bin
+*.safetensors
+*.pt
+
+# Ignore JSON data files, but keep label mappings
+*.json
+!Code/Eval/*.json
+
+# System files
+.DS_Store
+Thumbs.db
